@@ -1,11 +1,11 @@
 # AI Evaluation & Error Analysis — Cedar Home (Maple)
 
-**Noesis Beta Testing | December 2026**  
+**Noesis AI Beta Testing | December 2026**  
 **Evaluation conducted by Aqueelah**
 
 ## Project overview
 
-A hands-on AI evaluation case study completed as a Noesis beta tester, focused on behavioral failures, policy adherence, measurable evaluation criteria and evidence-based product recommendations.
+A hands-on AI evaluation case study completed as a Noesis AI beta tester, focused on behavioral failures, policy adherence, measurable evaluation criteria and evidence-based product recommendations.
 
 The central challenge: Maple, an AI customer support agent for Cedar Home, maintained a 4.1/5 automated helpfulness score while customer satisfaction declined, human escalation increased and incorrect promises generated financial losses in the case-study scenario.
 
@@ -107,4 +107,4 @@ A positive automated helpfulness score is not proof of reliable AI behavior. Eff
 
 ## Acknowledgment and scope
 
-Completed through Noesis beta testing. Cedar Home, Maple and the supplied metrics belong to the case-study environment. Recommendations are proposed improvements, not implemented production changes. Raw traces and JSON tests are excluded. The available open-coding file contains six verdicts with blank first-failure notes; missing evidence has not been reconstructed. Final literal rubric alignment is not independently verified. Materials shared with permission confirmed by the participant.
+Completed through Noesis AI beta testing. Cedar Home, Maple and the supplied metrics belong to the case-study environment. Recommendations are proposed improvements, not implemented production changes. Raw traces and JSON tests are excluded. The available open-coding file contains six verdicts with blank first-failure notes; missing evidence has not been reconstructed. Final literal rubric alignment is not independently verified. Materials shared with permission confirmed by the participant.
