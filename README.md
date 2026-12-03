@@ -1,6 +1,6 @@
 # AI Evaluation & Error Analysis — Cedar Home (Maple)
 
-**Noesis AI Beta Testing | December 2026**  
+**[Noesis AI](https://noesis-ai.app) Beta Testing | December 2026**  
 **Evaluation conducted by Aqueelah**
 
 ## Project overview
