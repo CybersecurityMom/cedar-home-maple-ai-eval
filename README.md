@@ -1,11 +1,12 @@
 # AI Evaluation & Error Analysis — Cedar Home (Maple)
 
 **[Noesis AI](https://noesis-ai.app) Beta Testing | December 2026**  
+**AI Product Manager Track (Simplified) — Cedar Home (Simple)**  
 **Evaluation conducted by Aqueelah**
 
 ## Project overview
 
-A hands-on AI evaluation case study completed as a Noesis AI beta tester, focused on behavioral failures, policy adherence, measurable evaluation criteria and evidence-based product recommendations.
+A hands-on AI evaluation case study completed as a Noesis AI beta tester in the AI Product Manager Track (Simplified), designed for product managers transitioning into AI Product Management. The evaluation focused on behavioral failures, policy adherence, measurable evaluation criteria and evidence-based product recommendations.
 
 The central challenge: Maple, an AI customer support agent for Cedar Home, maintained a 4.1/5 automated helpfulness score while customer satisfaction declined, human escalation increased and incorrect promises generated financial losses in the case-study scenario.
 
